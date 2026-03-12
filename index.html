@@ -12,7 +12,8 @@
         <p>Deja tu sugerencia para mejorar la experiencia estudiantil</p>
     </header>
     <main>
-        <form id="suggestion-form" action="#" method="post">
+        <form id="suggestion-form" name="suggestion" action="/" method="post" data-netlify="true">
+            <input type="hidden" name="form-name" value="suggestion">
             <label for="name">Nombre completo</label>
             <input type="text" id="name" name="name" required>
 
